@@ -274,6 +274,9 @@
     <button class="ta-tab" data-tab="pipeline"
             data-en="Pipeline Automation" data-ja="パイプライン自動化"
             role="tab" aria-selected="false">Pipeline Automation</button>
+    <button class="ta-tab" data-tab="ui"
+            data-en="UI" data-ja="UI"
+            role="tab" aria-selected="false">UI</button>
   </div>
 
   <!-- ══════════════════════════════════════
@@ -746,6 +749,52 @@
     </div>
 
   </div><!-- /tab-pipeline -->
+
+  <!-- ══════════════════════════════════════
+       UI
+  ══════════════════════════════════════ -->
+  <div class="ta-section" id="tab-ui" style="display:none;">
+
+    <!-- Figma to Unity UI -->
+    <div class="project-row">
+      <div class="project-info">
+        <h3><span data-en="Figma → Unity UI" data-ja="Figma → Unity UI">Figma → Unity UI</span> <span data-en="— Figma, Unity, uGUI" data-ja="— Figma、Unity、uGUI">— Figma, Unity, uGUI</span></h3>
+        <ul>
+          <li data-en="Game UI designed in Figma and rebuilt in Unity to under 1% pixel difference across three screens" data-ja="FigmaでゲームUIをデザインし、3画面にわたり1%未満のピクセル誤差でUnityに再現">Game UI designed in Figma and rebuilt in Unity to under 1% pixel difference across three screens</li>
+          <li data-en="Constraints, auto layout and components carried over as anchors, Layout Groups and prefabs" data-ja="制約、オートレイアウト、コンポーネントをアンカー、レイアウトグループ、プレハブとして移植">Constraints, auto layout and components carried over as anchors, Layout Groups and prefabs</li>
+          <li data-en="9-slice sprites and a Linear colour-space fix for transparency" data-ja="9スライススプライトとトランスパレンシーのためのリニアカラースペース修正">9-slice sprites and a Linear colour-space fix for transparency</li>
+        </ul>
+        <div class="btn-group">
+          <a href="https://youtu.be/AnYu6aHA5E0" target="_blank" class="watch-link" data-en="▶ Watch on YouTube" data-ja="▶ YouTubeで見る">▶ Watch on YouTube</a>
+        </div>
+      </div>
+      <div class="project-video" onclick="playVideo(this,'AnYu6aHA5E0')">
+        <img src="https://img.youtube.com/vi/AnYu6aHA5E0/maxresdefault.jpg" alt="Figma to Unity UI" onerror="this.src='https://img.youtube.com/vi/AnYu6aHA5E0/hqdefault.jpg'">
+        <div class="play-btn"></div>
+      </div>
+    </div>
+
+    <!-- Shader Health Bar -->
+    <div class="project-row">
+      <div class="project-info">
+        <h3><span data-en="Shader Health Bar" data-ja="シェーダーヘルスバー">Shader Health Bar</span> <span data-en="— Unity URP, HLSL, C#" data-ja="— Unity URP、HLSL、C#">— Unity URP, HLSL, C#</span></h3>
+        <ul>
+          <li data-en="Health bar drawn on a single quad by a custom HLSL shader, with no Canvas and no texture" data-ja="Canvasもテクスチャも使わず、カスタムHLSLシェーダーで1枚のクワッドに描画するヘルスバー">Health bar drawn on a single quad by a custom HLSL shader, with no Canvas and no texture</li>
+          <li data-en="Always faces the camera: the billboard is done in the vertex stage, so the bar never tilts or rotates with the character" data-ja="常にカメラを向く: ビルボードは頂点ステージで処理されるため、バーはキャラクターと一緒に傾いたり回転したりしない">Always faces the camera: the billboard is done in the vertex stage, so the bar never tilts or rotates with the character</li>
+          <li data-en="Damage feedback built in: a white damage chunk holds and drains after each hit, the colour switches at hurt and critical thresholds, and the bar clears on death and returns on revive" data-ja="ダメージフィードバック内蔵: ヒットごとに白いダメージチャンクが保持されてドレインし、傷とクリティカルの閾値でカラーが切り替わり、死亡でバーがクリアされ蘇生で戻る">Damage feedback built in: a white damage chunk holds and drains after each hit, the colour switches at hurt and critical thresholds, and the bar clears on death and returns on revive</li>
+          <li data-en="9 artist-tunable settings on one shared material (chunk hold and drain speed, two thresholds, four colours, border), with each bar carrying its own health value" data-ja="1つの共有マテリアルに9つのアーティスト調整可能な設定 (チャンクのホールド・ドレイン速度、2つの閾値、4色、ボーダー)、各バーが独自のヘルス値を保持">9 artist-tunable settings on one shared material (chunk hold and drain speed, two thresholds, four colours, border), with each bar carrying its own health value</li>
+        </ul>
+        <div class="btn-group">
+          <a href="https://youtu.be/PCMMangJ6GE" target="_blank" class="watch-link" data-en="▶ Watch on YouTube" data-ja="▶ YouTubeで見る">▶ Watch on YouTube</a>
+        </div>
+      </div>
+      <div class="project-video" onclick="playVideo(this,'PCMMangJ6GE')">
+        <img src="https://img.youtube.com/vi/PCMMangJ6GE/maxresdefault.jpg" alt="Shader Health Bar" onerror="this.src='https://img.youtube.com/vi/PCMMangJ6GE/hqdefault.jpg'">
+        <div class="play-btn"></div>
+      </div>
+    </div>
+
+  </div><!-- /tab-ui -->
 
   <footer>
     &copy; 2026 Sachin Desai &nbsp;·&nbsp;
